@@ -85,69 +85,12 @@ Mass=0.012566kg
 
 Calculate the Total Force
 F total=0.0737N+0.0142N+1.962N+2.50155N
-F total=4.55145N
+F total=0.257
 Calculate the Torque
-Torque (
-𝜏
-τ) is given by:
-
-𝜏
-=
-𝐹
-total
-×
-𝑟
-τ=F 
-total
-​
- ×r
-Where:
-
-𝑟
-r is the radius in meters (
-𝑟
-=
-30
- 
-mm
-=
-0.03
- 
-m
-r=30mm=0.03m).
-𝜏
-=
-4.55145
- 
-N
-×
-0.03
- 
-m
-τ=4.55145N×0.03m
-𝜏
-=
-0.136544
- 
-N
-\cdotp
-m
-τ=0.136544N\cdotpm
-Final Answer:
-Total Force: 
-4.55145
- 
-N
-4.55145N
-Torque: 
-0.1365
- 
-N
-\cdotp
-m
-0.1365N\cdotpm (rounded to 4 decimal places).
-​
-​
-
----
+Torque=(F)(r)
+= 2.621 kg-cm
+Based on the torque give reference of the image below we can decide the RPM and Adapter selection on the project which we have made
+the RPM=150
+The Adapter=12V center Shaft DC gear Motor
+![image](https://github.com/user-attachments/assets/257b0dc6-5bb4-47dd-ac0c-da624570ad04)
 
