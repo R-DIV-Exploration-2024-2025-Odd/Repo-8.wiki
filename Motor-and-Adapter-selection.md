@@ -99,3 +99,6 @@ The total torque is the sum of all individual torques:
 ### Conclusion:
 The total torque required for the system is **0.1351 Nm**.
 
+
+Selected motor nema 70
+
